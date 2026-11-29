@@ -1,0 +1,13 @@
+h1 {
+  background-color: lightgreen;
+}
+.txt-1{  color: aqua          
+    font-size: 15px;        
+    font-weight: bold;           
+    text-decoration: underline;
+      }
+.txt-2{ color: red          
+    font-size: 17px;        
+    font-family: Arial;    
+    font-weight: bold;           
+    text-decoration: underline;}
