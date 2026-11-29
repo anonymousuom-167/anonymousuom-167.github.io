@@ -2,13 +2,13 @@ highlight {
   
   color: lightgreen}
 
-.txt-1{  color: aqua;          
+.txt-1{  color: red;          
     font-size: 15px;        
     font-weight: bold;           
     text-decoration: underline;
    }
 
-.txt-2{ color: red;          
+.txt-2{ color: blue;          
     font-size: 17px;        
     font-family: Arial;    
     font-weight: bold;           
