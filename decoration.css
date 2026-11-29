@@ -1,13 +1,19 @@
-h1 {
-  background-color: lightgreen;
-}
+highlight {
+  background-color: lightgreen}
+
 .txt-1{  color: aqua          
     font-size: 15px;        
     font-weight: bold;           
     text-decoration: underline;
-      }
+   }
+
 .txt-2{ color: red          
     font-size: 17px;        
     font-family: Arial;    
     font-weight: bold;           
     text-decoration: underline;}
+
+h2{background-color: yellow
+  margin: 15px 10px 10px 8px;}
+
+   
